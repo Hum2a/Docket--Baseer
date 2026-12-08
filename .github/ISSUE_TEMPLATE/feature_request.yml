@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a change to Docket’s tracker, API, or docs.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Docket is a single-owner tracker on the Cloudflare free tier. Ideas that need login, multi-tenant accounts, or paid Cloudflare products need a clear reason.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is awkward or missing today?
+      placeholder: Reminders due tomorrow are easy to miss until the morning digest.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? Mention the page or API if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered, including "leave it".
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Board
+        - List
+        - Stats
+        - Notes or reminders
+        - Documents
+        - Email
+        - Import
+        - API or database
+        - Docs
+        - Other
+    validations:
+      required: true

@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in Docket does not behave as documented or as the UI promises.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to write this up. Leave out secrets, database URLs, and real candidate or employer details from a live job search.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+      placeholder: Dragging a card to Interview snaps back to Applied.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Board (/)
+        - List (/list)
+        - Stats (/stats)
+        - Settings
+        - Application detail
+        - API
+        - Import script
+        - Deploy / CI
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Local (npm run dev)
+        - Staging
+        - Production (docket.baseer.co.uk)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the board
+        2. Drag a wishlist card to Applied
+        3. Refresh
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Logs or screenshots
+      description: Redact tokens and personal data. Browser console and Worker errors help.
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+      description: `git rev-parse --short HEAD`, or "production" if you only used the live site.
+      placeholder: 668cade
